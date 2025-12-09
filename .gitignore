@@ -1,0 +1,143 @@
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.env/
+
+# PyCharm
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# 数据文件和缓存
+*.npy
+*.npz
+*.csv
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# 图片文件（除了源代码中的示例图）
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.ico
+!README.md
+!docs/
+
+# 临时文件夹 - 特别添加
+temp/
+tmp/
+.temp/
+.tmp/
+*.tmp
+*.temp
+
+# 日志文件
+*.log
+*.log.*
+logs/
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 操作系统文件
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# 项目特定的忽略
+# 大型数据文件
+data/raw/
+data/processed/
+data/external/
+
+# 模型文件
+models/
+*.pth
+*.pt
+*.ckpt
+
+# 配置文件（可选的，如果要包含配置模板）
+# !config.example.yaml
+
+# 文档构建产物
+docs/_build/
+docs/build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 包管理
+Pipfile.lock
+poetry.lock
+requirements.txt  # 注意：这个文件应该被包含，但如果用其他方式管理依赖可以忽略
+!requirements.txt  # 保留 requirements.txt
+
+# 开发环境配置文件
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE配置
+.project
+.pydevproject
+.settings/
+
+# 其他
+.cache
+.mypy_cache/
+.pytest_cache/
+.tox/
+.venv/
+node_modules/
+bower_components/
+jspm_packages/
